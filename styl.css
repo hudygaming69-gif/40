@@ -1,0 +1,59 @@
+body {
+    font-family: Tahoma;
+    margin: 0;
+}
+
+header, footer {
+    background-color: Maroon;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+main {
+    display: flex;
+}
+
+.lewa {
+    background-color: LightSalmon;
+    width: 50%;
+    height: 500px;
+}
+
+.prawa {
+    background-color: DarkSalmon;
+    width: 50%;
+    height: 500px;
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+table, th, td {
+    border: 1px solid Maroon;
+}
+
+table {
+    width: 85%;
+    border-collapse: collapse;
+    margin: auto;
+}
+
+ol {
+    list-style-type: decimal;
+}
+
+button {
+    background-color: Maroon;
+    color: white;
+    border: none;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 10px;
+}
+
+button:hover {
+    background-color: white;
+    color: Maroon;
+}

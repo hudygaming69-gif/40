@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zgłoszenia</title>
+<link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Zgłoszenia wydarzeń</h1>
+</header>
+
+<main>
+
+<section class="lewa">
+    <h2>Personel</h2>
+
+    <form method="post">
+        <input type="radio" name="opcja" checked> Policjant
+        <input type="radio" name="opcja"> Ratownik
+        <br><br>
+        <button type="submit">Pokaż</button>
+    </form>
+
+    <h3>Wybrano opcję: ratownik</h3>
+
+    <table>
+        <tr>
+            <th>Id</th>
+            <th>Imię</th>
+            <th>Nazwisko</th>
+        </tr>
+        <tr><td>3</td><td>Joanna</td><td>Nowak</td></tr>
+        <tr><td>4</td><td>Karolina</td><td>Mizerska</td></tr>
+        <tr><td>9</td><td>Leon</td><td>Zawodowiec</td></tr>
+        <tr><td>12</td><td>Alfred</td><td>Wolny</td></tr>
+        <tr><td>13</td><td>Tomasz</td><td>Warta</td></tr>
+        <tr><td>15</td><td>Katarzyna</td><td>Lenos</td></tr>
+        <tr><td>17</td><td>August</td><td>Weldi</td></tr>
+    </table>
+</section>
+
+<section class="prawa">
+    <h2>Nowe zgłoszenie</h2>
+
+    <ol>
+        <li>Nowak</li>
+        <li>Sosnowska</li>
+        <li>Mizer</li>
+    </ol>
+
+    <form method="post">
+        <label>Wybierz id osoby z listy:</label>
+        <input type="number">
+        <button type="submit">Dodaj zgłoszenie</button>
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Stronę wykonał: 00000000000</p>
+</footer>
+
+</body>
+</html>
